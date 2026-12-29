@@ -45,3 +45,5 @@ next-env.d.ts
 
 # Original artwork - local only
 /image-originals/
+
+/page-backups/

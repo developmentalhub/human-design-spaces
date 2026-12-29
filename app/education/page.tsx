@@ -12,25 +12,7 @@ export default function EducationPage() {
   return (
     <main className="ed-page">
 
-      <header className="ed-header">
-        <Link href="/" className="ed-brand">
-          <span>Human Design Spaces</span>
-          <small>Human-Centred Design & Allied Health Consultancy</small>
-        </Link>
-
-        <nav aria-label="Main navigation">
-          <Link href="/">Home</Link>
-          <Link href="/consultancy">Consultancy</Link>
-          <Link href="/hospitality">Hospitality</Link>
-          <Link href="/healthcare">Healthcare</Link>
-          <Link href="/aged-care">Aged Care</Link>
-          <Link href="/education" aria-current="page">Education</Link>
-          <Link href="/portfolio">Portfolio</Link>
-          <Link href="/#enquiries" className="ed-button">
-            Project Enquiries
-          </Link>
-        </nav>
-      </header>
+      
 
       <section className="ed-hero">
         <div>
@@ -263,7 +245,7 @@ export default function EducationPage() {
             environment and the people using it.
           </p>
 
-          <Link href="/#about" className="ed-text-link">
+          <Link href="/about" className="ed-text-link">
             Meet Robyn Papworth
           </Link>
 
@@ -317,15 +299,12 @@ export default function EducationPage() {
           Melbourne, Australia · Available for international consultancy
         </p>
 
-        <Link href="/#enquiries" className="ed-light-button">
+        <Link href="/enquiries" className="ed-light-button">
           Project Enquiries
         </Link>
       </section>
 
-      <footer className="ed-footer">
-        <Link href="/">Human Design Spaces</Link>
-        <span>Human-Centred Design & Allied Health Consultancy</span>
-      </footer>
+      
 
       <style>{`
         .ed-page {

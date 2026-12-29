@@ -198,8 +198,12 @@ export default function EnquiryForm() {
       </p>
 
       <p className="en-note">
-        By submitting this form, you agree that we may use these
-        details to respond to your project enquiry.
+        We collect your enquiry details to respond and explore potential
+        project collaboration. Information is processed through our
+        website hosting and email providers, which may operate overseas.
+        Read our <a href="/privacy" style={{ textDecoration: "underline" }}>
+          Privacy Notice
+        </a> for more information.
       </p>
 
       <button

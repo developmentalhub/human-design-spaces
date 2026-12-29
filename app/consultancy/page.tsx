@@ -583,30 +583,7 @@ export default function ConsultancyPage() {
         }
       `}</style>
 
-      <header className="cons-header">
-        <a href="/" className="cons-logo">
-          human design
-          <span>spaces.</span>
-        </a>
-
-        <nav className="cons-nav" aria-label="Main navigation">
-          <a href="/">Home</a>
-
-          <a href="/consultancy" aria-current="page">
-            Consultancy
-          </a>
-
-          <a href="/hospitality">Hospitality</a>
-          <a href="/healthcare">Healthcare</a>
-          <a href="/aged-care">Aged Care</a>
-          <a href="/portfolio">Portfolio</a>
-          <a href="/#about">About</a>
-
-          <a href="/#enquiries" className="cons-button">
-            Project Enquiries
-          </a>
-        </nav>
-      </header>
+      
 
       <main>
         <section className="cons-hero">
@@ -756,7 +733,7 @@ export default function ConsultancyPage() {
                   quoted separately.
                 </p>
 
-                <a href="/#enquiries" className="cons-button">
+                <a href="/enquiries" className="cons-button">
                   Enquire About a Review
                 </a>
               </article>
@@ -805,7 +782,7 @@ export default function ConsultancyPage() {
                   agreed before commencement.
                 </p>
 
-                <a href="/#enquiries" className="cons-button">
+                <a href="/enquiries" className="cons-button">
                   Explore Project Consultancy
                 </a>
               </article>
@@ -923,28 +900,13 @@ export default function ConsultancyPage() {
             design decision.
           </p>
 
-          <a href="/#enquiries" className="cons-button">
+          <a href="/enquiries" className="cons-button">
             Start a Project Enquiry
           </a>
         </section>
       </main>
 
-      <footer className="cons-footer">
-        <div>
-          <p className="cons-footer-brand">
-            human design spaces.
-          </p>
-
-          <p>
-            Human-Centred Design &amp; Allied Health Consultancy
-          </p>
-        </div>
-
-        <div>
-          <p>Melbourne, Australia</p>
-          <p>Working internationally</p>
-        </div>
-      </footer>
+      
     </div>
   );
 }

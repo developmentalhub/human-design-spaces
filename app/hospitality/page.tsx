@@ -688,30 +688,7 @@ export default function HospitalityPage() {
 
       `}</style>
 
-      <header className="hotel-header">
-        <a href="/" className="hotel-logo">
-          human design
-          <span>spaces.</span>
-        </a>
-
-        <nav className="hotel-nav" aria-label="Main navigation">
-          <a href="/">Home</a>
-          <a href="/consultancy">Consultancy</a>
-
-          <a href="/hospitality" aria-current="page">
-            Hospitality
-          </a>
-
-          <a href="/healthcare">Healthcare</a>
-          <a href="/aged-care">Aged Care</a>
-          <a href="/portfolio">Portfolio</a>
-          <a href="/#about">About</a>
-
-          <a href="/#enquiries" className="hotel-button">
-            Project Enquiries
-          </a>
-        </nav>
-      </header>
+      
 
       <main>
         <section className="hotel-hero">
@@ -1264,28 +1241,13 @@ export default function HospitalityPage() {
             experience you want to create.
           </p>
 
-          <a href="/#enquiries" className="hotel-button">
+          <a href="/enquiries" className="hotel-button">
             Start a Project Enquiry
           </a>
         </section>
       </main>
 
-      <footer className="hotel-footer">
-        <div>
-          <p className="hotel-footer-brand">
-            human design spaces.
-          </p>
-
-          <p>
-            Human-Centred Design &amp; Allied Health Consultancy
-          </p>
-        </div>
-
-        <div>
-          <p>Melbourne, Australia</p>
-          <p>Working internationally</p>
-        </div>
-      </footer>
+      
     </div>
   );
 }

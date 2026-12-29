@@ -643,25 +643,7 @@ export default function Home() {
         }
       `}</style>
 
-      <header className="hds-header">
-        <Link href="/" className="hds-logo">
-          human design
-          <span>spaces.</span>
-        </Link>
-
-        <nav className="hds-nav" aria-label="Main navigation">
-          <Link href="/consultancy">Consultancy</Link>
-          <a href="#sectors">Sectors</a>
-          <Link href="/portfolio">Portfolio</Link>
-          <a href="#philosophy">Design Principles</a>
-          <a href="#about">About</a>
-          <a href="#assessment">Assessment Tools</a>
-
-          <a href="#enquiries" className="hds-button">
-            Project Enquiries
-          </a>
-        </nav>
-      </header>
+      
 
       <main>
         <section className="hds-hero">
@@ -1001,22 +983,7 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="hds-footer">
-        <div>
-          <p className="hds-footer-brand">
-            human design spaces.
-          </p>
-
-          <p>
-            Human-Centred Design &amp; Allied Health Consultancy
-          </p>
-        </div>
-
-        <div>
-          <p>Melbourne, Australia</p>
-          <p>Working internationally</p>
-        </div>
-      </footer>
+      
     </div>
   );
 }

@@ -12,26 +12,7 @@ export default function AboutPage() {
   return (
     <main className="au-page">
 
-      <header className="au-header">
-        <Link href="/" className="au-brand">
-          <span>Human Design Spaces</span>
-          <small>Human-Centred Design & Allied Health Consultancy</small>
-        </Link>
-
-        <nav aria-label="Main navigation">
-          <Link href="/">Home</Link>
-          <Link href="/consultancy">Consultancy</Link>
-          <Link href="/hospitality">Hospitality</Link>
-          <Link href="/healthcare">Healthcare</Link>
-          <Link href="/aged-care">Aged Care</Link>
-          <Link href="/education">Education</Link>
-          <Link href="/portfolio">Portfolio</Link>
-          <Link href="/about" aria-current="page">About</Link>
-          <Link href="/#enquiries" className="au-button">
-            Project Enquiries
-          </Link>
-        </nav>
-      </header>
+      
 
       <section className="au-hero">
 
@@ -304,16 +285,13 @@ export default function AboutPage() {
           we welcome the opportunity to collaborate.
         </p>
 
-        <Link href="/#enquiries" className="au-light-button">
+        <Link href="/enquiries" className="au-light-button">
           Project Enquiries
         </Link>
 
       </section>
 
-      <footer className="au-footer">
-        <Link href="/">Human Design Spaces</Link>
-        <span>Melbourne, Australia · International consultancy</span>
-      </footer>
+      
 
       <style>{`
         .au-page {

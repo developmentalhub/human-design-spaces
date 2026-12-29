@@ -35,26 +35,7 @@ export default function AssessmentToolsPage() {
   return (
     <main className="at-page">
 
-      <header className="at-header">
-        <Link href="/" className="at-brand">
-          <span>Human Design Spaces</span>
-          <small>Human-Centred Design & Allied Health Consultancy</small>
-        </Link>
-
-        <nav aria-label="Main navigation">
-          <Link href="/">Home</Link>
-          <Link href="/consultancy">Consultancy</Link>
-          <Link href="/hospitality">Hospitality</Link>
-          <Link href="/healthcare">Healthcare</Link>
-          <Link href="/aged-care">Aged Care</Link>
-          <Link href="/education">Education</Link>
-          <Link href="/portfolio">Portfolio</Link>
-          <Link href="/about">About</Link>
-          <Link href="/enquiries" className="at-button">
-            Project Enquiries
-          </Link>
-        </nav>
-      </header>
+      
 
       <section className="at-hero">
 
@@ -242,10 +223,7 @@ export default function AssessmentToolsPage() {
 
       </section>
 
-      <footer className="at-footer">
-        <Link href="/">Human Design Spaces</Link>
-        <span>Human-Centred Design & Allied Health Consultancy</span>
-      </footer>
+      
 
       <style>{`
         .at-page {

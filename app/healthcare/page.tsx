@@ -62,25 +62,7 @@ const studies = [
 export default function HealthcarePage() {
   return (
     <main className="healthcare-page">
-      <header className="hc-header">
-        <Link href="/" className="hc-brand">
-          <span>Human Design Spaces</span>
-          <small>Human-Centred Design & Allied Health Consultancy</small>
-        </Link>
-
-        <nav aria-label="Main navigation">
-          <Link href="/">Home</Link>
-          <Link href="/consultancy">Consultancy</Link>
-          <Link href="/hospitality">Hospitality</Link>
-          <Link href="/healthcare" aria-current="page">Healthcare</Link>
-          <Link href="/aged-care">Aged Care</Link>
-          <Link href="/portfolio">Portfolio</Link>
-          <Link href="/#about">About</Link>
-          <Link href="/#enquiries" className="hc-nav-button">
-            Project Enquiries
-          </Link>
-        </nav>
-      </header>
+      
 
       <section className="hc-hero">
         <div className="hc-hero-copy">
@@ -285,7 +267,7 @@ export default function HealthcarePage() {
             approach to environmental design consultancy.
           </p>
 
-          <Link href="/#about" className="hc-text-link">
+          <Link href="/about" className="hc-text-link">
             Meet Robyn Papworth
           </Link>
         </div>
@@ -334,15 +316,12 @@ export default function HealthcarePage() {
           Melbourne, Australia · Available for international consultancy
         </p>
 
-        <Link href="/#enquiries" className="hc-light-button">
+        <Link href="/enquiries" className="hc-light-button">
           Project Enquiries
         </Link>
       </section>
 
-      <footer className="hc-footer">
-        <Link href="/">Human Design Spaces</Link>
-        <span>Human-Centred Design & Allied Health Consultancy</span>
-      </footer>
+      
 
       <style>{`
         .healthcare-page {

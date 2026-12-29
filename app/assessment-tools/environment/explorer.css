@@ -1,0 +1,68 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" source(none);
+
+@source "./page.tsx";
+
+.hds-environment-explorer {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    width: 100%;
+    min-width: 0;
+}
+
+:where(.hds-environment-explorer, .hds-environment-explorer *) {
+    box-sizing: border-box;
+}
+
+:where(.hds-environment-explorer) :where(
+    h1, h2, h3, h4, h5, h6, p, figure,
+    blockquote, dl, dd
+) {
+    margin: 0;
+}
+
+:where(.hds-environment-explorer) :where(button, input, textarea, select) {
+    font: inherit;
+    color: inherit;
+}
+
+:where(.hds-environment-explorer) :where(button) {
+    cursor: pointer;
+    background-color: transparent;
+    border: 0 solid;
+    padding: 0;
+}
+
+:where(.hds-environment-explorer) :where(button:disabled) {
+    cursor: not-allowed;
+}
+
+:where(.hds-environment-explorer) :where(fieldset) {
+    border: 0;
+    padding: 0;
+    margin: 0;
+    min-width: 0;
+}
+
+:where(.hds-environment-explorer) :where(img, video, svg) {
+    display: block;
+    max-width: 100%;
+}
+
+:where(.hds-environment-explorer) :where(img, video) {
+    height: auto;
+}
+
+:where(.hds-environment-explorer) :where(
+    button, input, textarea, select, a
+):focus-visible {
+    outline: 2px solid #315b46;
+    outline-offset: 3px;
+}
+
+@media print {
+    .hds-environment-explorer {
+        background: white;
+        color: #203c31;
+    }
+}

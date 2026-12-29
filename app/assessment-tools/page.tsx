@@ -143,11 +143,23 @@ export default function AssessmentToolsPage() {
 
           <div className="at-availability">
 
-            <strong>Interactive tool coming soon</strong>
+            <strong>Developmental Environment Explorer</strong>
 
             <p>
-              Our existing environmental assessment tool is being
-              prepared for Human Design Spaces.
+              Walk through your learning environment, recognise its strengths
+              and discover opportunities for meaningful change.
+            </p>
+
+            <Link
+              href="/assessment-tools/environment"
+              className="at-launch"
+            >
+              Start exploring
+            </Link>
+
+            <p className="at-pilot-note">
+              Interactive pilot. Save your progress and return at your own pace.
+              This is a reflective design tool, not a compliance assessment.
             </p>
 
           </div>
@@ -428,7 +440,41 @@ export default function AssessmentToolsPage() {
           border-left: 3px solid #697d65;
         }
 
-        .at-availability strong {
+        .at-page .at-launch {
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          min-height: 48px;
+          padding: 14px 26px;
+          margin-top: 20px;
+          background: #304b3e;
+          color: #ffffff;
+          border: 1px solid #304b3e;
+          text-decoration: none;
+          font-size: 0.95rem;
+          font-weight: 500;
+          line-height: 1.4;
+          transition: background 180ms ease;
+        }
+
+        .at-page .at-launch:hover {
+          background: #476655;
+          border-color: #476655;
+        }
+
+        .at-page .at-launch:focus-visible {
+          outline: 3px solid #304b3e;
+          outline-offset: 4px;
+        }
+
+        .at-availability .at-pilot-note {
+          margin-top: 16px;
+          font-size: 0.8rem;
+          line-height: 1.6;
+          color: #405247;
+        }
+
+.at-availability strong {
           font-weight: 600;
           font-size: 0.9rem;
         }

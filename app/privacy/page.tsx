@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Privacy Notice | Human Design Spaces",
   description:
-    "Information about how Human Design Spaces collects and handles personal information through its website and project enquiries.",
+    "Information about privacy, website enquiries and locally saved environmental assessments at Human Design Spaces.",
 };
 
 export default function PrivacyPage() {
@@ -101,6 +101,37 @@ export default function PrivacyPage() {
             project information may be shared with collaborators
             for agreed project purposes, subject to appropriate
             considerations of confidentiality and permission.
+          </p>
+        </section>
+
+        <section>
+          <h2>Environmental assessment tools</h2>
+
+          <p>
+            The Developmental Environment Explorer saves assessment
+            progress, ratings, observations and optional service
+            information within your browser using local storage.
+            The current version does not submit your assessment
+            responses to Human Design Spaces.
+          </p>
+
+          <p>
+            Saved information may remain available on the same
+            device and browser profile until you reset the assessment
+            or clear the website's stored data. Please consider this
+            when using a shared device.
+          </p>
+
+          <p>
+            Exported assessment backups and printed reports may
+            contain information you have entered. You are responsible
+            for storing and sharing these copies appropriately.
+          </p>
+
+          <p>
+            Please do not enter identifiable information about
+            children, patients or residents, personal health
+            information, or confidential project details.
           </p>
         </section>
 

@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Aged Care & Retirement Living | Human Design Spaces",
+  title: "Aged Care & Retirement Living | Robyn Papworth",
   description:
     "Allied health-informed design consultancy for aged care and retirement living, exploring functional independence, meaningful participation, sensory experience and connection to nature.",
 };

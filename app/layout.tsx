@@ -16,20 +16,20 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://humandesignspaces.com"),
 
-  title: "Human Design Spaces | Allied Health & Human-Centred Design",
+  title: "Robyn Papworth | Allied Health & Human-Centred Design",
 
   description:
     "Allied health-informed environmental design consultancy and architectural visualisation for hospitality, healthcare, aged care, education and accessible environments.",
 
-  applicationName: "Human Design Spaces",
+  applicationName: "Robyn Papworth",
 
   authors: [{ name: "Robyn Papworth" }],
 
   openGraph: {
-    title: "Human Design Spaces",
+    title: "Robyn Papworth",
     description:
       "Understanding people. Informing spaces. Allied health-informed design consultancy and architectural visualisation.",
-    siteName: "Human Design Spaces",
+    siteName: "Robyn Papworth",
     locale: "en_AU",
     type: "website",
     images: [
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Human Design Spaces",
+    title: "Robyn Papworth",
     description:
       "Human-centred design and allied health consultancy.",
     images: ["/images/homepage-hero.webp"],

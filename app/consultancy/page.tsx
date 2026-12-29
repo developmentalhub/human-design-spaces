@@ -2,7 +2,7 @@ import Image from "next/image";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Specialist Consultancy | Human Design Spaces",
+  title: "Specialist Consultancy | Robyn Papworth",
   description:
     "Allied health-informed environmental design reviews, functional accessibility and specialist project consultancy.",
 };

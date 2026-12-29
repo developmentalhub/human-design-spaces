@@ -2,9 +2,9 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Privacy Notice | Human Design Spaces",
+  title: "Privacy Notice | Robyn Papworth",
   description:
-    "Information about privacy, website enquiries and locally saved environmental assessments at Human Design Spaces.",
+    "Information about privacy, website enquiries and locally saved environmental assessments at Robyn Papworth.",
 };
 
 export default function PrivacyPage() {
@@ -28,9 +28,7 @@ export default function PrivacyPage() {
           <h2>Who we are</h2>
 
           <p>
-            Human Design Spaces is operated through the existing
-            Play Move Improve business, led by Robyn Papworth
-            (ABN 17 415 190 263).
+            This website is operated by Play Move Improve Pty Ltd (ABN 17 415 190 263). Robyn Papworth is the lead consultant.
           </p>
 
           <p>
@@ -112,7 +110,7 @@ export default function PrivacyPage() {
             progress, ratings, observations and optional service
             information within your browser using local storage.
             The current version does not submit your assessment
-            responses to Human Design Spaces.
+            responses to Robyn Papworth.
           </p>
 
           <p>
@@ -207,7 +205,7 @@ export default function PrivacyPage() {
 
           <p>
             Robyn Papworth<br />
-            Human Design Spaces / Play Move Improve<br />
+            Play Move Improve Pty Ltd<br />
             ABN 17 415 190 263<br />
             Melbourne, Victoria, Australia
           </p>

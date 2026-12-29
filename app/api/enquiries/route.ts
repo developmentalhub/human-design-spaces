@@ -106,7 +106,7 @@ export async function POST(request: Request) {
   }
 
   const text = [
-    "NEW HUMAN DESIGN SPACES PROJECT ENQUIRY",
+    "NEW ROBYN PAPWORTH PROJECT ENQUIRY",
     "",
     `Name: ${name}`,
     `Email: ${email}`,
@@ -131,7 +131,7 @@ export async function POST(request: Request) {
         from,
         to: ["hello@humandesignspaces.com"],
         reply_to: email,
-        subject: `Human Design Spaces enquiry | ${sector}`,
+        subject: `Robyn Papworth enquiry | ${sector}`,
         text,
       }),
       cache: "no-store",

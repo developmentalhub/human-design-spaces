@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Healthcare & Rehabilitation Design | Human Design Spaces",
+  title: "Healthcare & Rehabilitation Design | Robyn Papworth",
   description:
     "Allied health-informed environmental design consultancy for hospitals, rehabilitation clinics and healthcare environments.",
 };

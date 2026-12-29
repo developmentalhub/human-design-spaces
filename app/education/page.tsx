@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Early Childhood & Education | Human Design Spaces",
+  title: "Early Childhood & Education | Robyn Papworth",
   description:
     "Developmentally informed environmental design consultancy for early childhood services, schools and learning environments.",
 };

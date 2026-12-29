@@ -1,0 +1,7 @@
+.env
+.env.*
+image-originals/
+page-backups/
+*.backup-*
+*.tmp
+t Total images*

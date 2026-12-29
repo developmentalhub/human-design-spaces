@@ -39,7 +39,7 @@ export function SiteHeader() {
 
         <Link href="/" className={styles.brand}>
           <span className={styles.brandName}>
-            Human Design Spaces
+            Robyn Papworth
           </span>
 
           <span className={styles.tagline}>
@@ -154,7 +154,7 @@ export function SiteFooter() {
         <div className={styles.footerIdentity}>
 
           <Link href="/" className={styles.footerBrand}>
-            Human Design Spaces
+            Robyn Papworth
           </Link>
 
           <p>
@@ -165,7 +165,14 @@ export function SiteFooter() {
             Melbourne, Australia · International consultancy
           </p>
 
-        </div>
+        
+          <p>
+            Consultancy services provided by Play Move Improve Pty Ltd
+            <br />
+            ABN 17 415 190 263
+          </p>
+
+</div>
 
         <nav className={styles.footerNav} aria-label="Footer navigation">
 

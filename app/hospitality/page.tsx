@@ -4,7 +4,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Hospitality & Hotel Design Consultancy | Human Design Spaces",
+  title: "Hospitality & Hotel Design Consultancy | Robyn Papworth",
   description:
     "Allied health-informed hospitality design consultancy, specialising in guest experience, functional accessibility, sensory comfort and human-centred environments.",
 };

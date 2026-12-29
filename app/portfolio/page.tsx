@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Design Portfolio | Human Design Spaces",
+  title: "Design Portfolio | Robyn Papworth",
   description:
     "Explore human-centred architectural concepts and environmental design review examples across hospitality, healthcare, aged care and education.",
 };
@@ -257,7 +257,7 @@ export default function PortfolioPage() {
 
         <div>
           <p>
-            Human Design Spaces provides allied health-informed
+            Robyn Papworth provides allied health-informed
             environmental design consultancy, with architectural
             visualisation support available where appropriate.
           </p>

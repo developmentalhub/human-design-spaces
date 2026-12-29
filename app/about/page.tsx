@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Us | Human Design Spaces",
+  title: "About Us | Robyn Papworth",
   description:
     "Allied health expertise and architectural visualisation, working collaboratively with architects, designers and project teams.",
 };
@@ -17,7 +17,7 @@ export default function AboutPage() {
       <section className="au-hero">
 
         <div>
-          <p className="au-eyebrow">About Human Design Spaces</p>
+          <p className="au-eyebrow">About Robyn Papworth</p>
 
           <h1>
             A complementary perspective.

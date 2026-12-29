@@ -4,9 +4,9 @@ import type { Metadata } from "next";
 import EnquiryForm from "./EnquiryForm";
 
 export const metadata: Metadata = {
-  title: "Project Enquiries | Human Design Spaces",
+  title: "Project Enquiries | Robyn Papworth",
   description:
-    "Connect with Human Design Spaces for allied health-informed environmental design consultancy and architectural visualisation.",
+    "Connect with Robyn Papworth for allied health-informed environmental design consultancy and architectural visualisation.",
 };
 
 export default function EnquiriesPage() {

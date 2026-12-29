@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Environmental Assessment Tools | Human Design Spaces",
+  title: "Environmental Assessment Tools | Robyn Papworth",
   description:
     "Explore environmental assessment through functional accessibility, human movement, sensory experiences and meaningful participation.",
 };
